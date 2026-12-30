@@ -1,0 +1,4 @@
+target,users,popularity,item_based
+0-10 fans,217,0.0000,0.0000
+11-50 fans,245,0.0000,0.0490
+51+ fans,147,0.1769,0.2993

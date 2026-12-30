@@ -1,0 +1,31 @@
+{
+  "test_users": 609,
+  "test_movies_never_seen_in_training": 16,
+  "neighbours": 20,
+  "shrink": 10,
+  "recall@10": {
+    "popularity": 0.0427,
+    "item_based": 0.092,
+    "difference_95_percent_interval": [
+      0.0263,
+      0.0722
+    ]
+  },
+  "ndcg@10": {
+    "popularity": 0.0245,
+    "item_based": 0.0438,
+    "difference_95_percent_interval": [
+      0.0065,
+      0.0324
+    ]
+  },
+  "users_hit": {
+    "popularity": 26,
+    "item_based": 56,
+    "both": 15
+  },
+  "different_movies_recommended": {
+    "popularity": 114,
+    "item_based": 695
+  }
+}
